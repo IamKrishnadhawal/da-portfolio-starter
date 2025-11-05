@@ -1,0 +1,61 @@
+order_id,order_date,region,category,customer_type,units_sold,unit_price,revenue
+ORD1000,2024-01-01,North,Electronics,New,5,299,1495
+ORD1001,2024-01-02,North,Furniture,Returning,6,159,954
+ORD1002,2024-01-03,North,Office Supplies,New,7,49,343
+ORD1003,2024-01-04,North,Electronics,Returning,9,299,2691
+ORD1004,2024-01-05,North,Furniture,New,11,159,1749
+ORD1005,2024-01-06,North,Office Supplies,Returning,13,49,637
+ORD1006,2024-01-07,North,Electronics,New,15,299,4485
+ORD1007,2024-01-08,North,Furniture,Returning,17,159,2703
+ORD1008,2024-01-09,North,Office Supplies,New,19,49,931
+ORD1009,2024-01-10,North,Electronics,Returning,21,299,6279
+ORD1010,2024-01-11,North,Furniture,New,23,159,3657
+ORD1011,2024-01-12,North,Office Supplies,Returning,25,49,1225
+ORD1012,2024-01-13,North,Electronics,New,27,299,8073
+ORD1013,2024-01-14,North,Furniture,Returning,29,159,4611
+ORD1014,2024-01-15,North,Office Supplies,New,31,49,1519
+ORD1015,2024-01-16,South,Electronics,Returning,33,299,9867
+ORD1016,2024-01-17,South,Furniture,New,35,159,5565
+ORD1017,2024-01-18,South,Office Supplies,Returning,37,49,1813
+ORD1018,2024-01-19,South,Electronics,New,39,299,11661
+ORD1019,2024-01-20,South,Furniture,Returning,41,159,6519
+ORD1020,2024-01-21,South,Office Supplies,New,43,49,2107
+ORD1021,2024-01-22,South,Electronics,Returning,45,299,13455
+ORD1022,2024-01-23,South,Furniture,New,47,159,7473
+ORD1023,2024-01-24,South,Office Supplies,Returning,49,49,2401
+ORD1024,2024-01-25,South,Electronics,New,51,299,15249
+ORD1025,2024-01-26,South,Furniture,Returning,53,159,8427
+ORD1026,2024-01-27,South,Office Supplies,New,55,49,2695
+ORD1027,2024-01-28,South,Electronics,Returning,57,299,17043
+ORD1028,2024-01-29,South,Furniture,New,59,159,9381
+ORD1029,2024-01-30,South,Office Supplies,Returning,61,49,2989
+ORD1030,2024-01-31,East,Electronics,New,63,299,18837
+ORD1031,2024-02-01,East,Furniture,Returning,65,159,10335
+ORD1032,2024-02-02,East,Office Supplies,New,67,49,3283
+ORD1033,2024-02-03,East,Electronics,Returning,69,299,20631
+ORD1034,2024-02-04,East,Furniture,New,71,159,11289
+ORD1035,2024-02-05,East,Office Supplies,Returning,73,49,3577
+ORD1036,2024-02-06,East,Electronics,New,75,299,22425
+ORD1037,2024-02-07,East,Furniture,Returning,77,159,12243
+ORD1038,2024-02-08,East,Office Supplies,New,79,49,3871
+ORD1039,2024-02-09,East,Electronics,Returning,81,299,24219
+ORD1040,2024-02-10,East,Furniture,New,83,159,13197
+ORD1041,2024-02-11,East,Office Supplies,Returning,85,49,4165
+ORD1042,2024-02-12,East,Electronics,New,87,299,26013
+ORD1043,2024-02-13,East,Furniture,Returning,89,159,14151
+ORD1044,2024-02-14,East,Office Supplies,New,91,49,4459
+ORD1045,2024-02-15,West,Electronics,Returning,93,299,27807
+ORD1046,2024-02-16,West,Furniture,New,95,159,15105
+ORD1047,2024-02-17,West,Office Supplies,Returning,97,49,4753
+ORD1048,2024-02-18,West,Electronics,New,99,299,29601
+ORD1049,2024-02-19,West,Furniture,Returning,101,159,16059
+ORD1050,2024-02-20,West,Office Supplies,New,103,49,5047
+ORD1051,2024-02-21,West,Electronics,Returning,105,299,31395
+ORD1052,2024-02-22,West,Furniture,New,107,159,17013
+ORD1053,2024-02-23,West,Office Supplies,Returning,109,49,5341
+ORD1054,2024-02-24,West,Electronics,New,111,299,33189
+ORD1055,2024-02-25,West,Furniture,Returning,113,159,17967
+ORD1056,2024-02-26,West,Office Supplies,New,115,49,5635
+ORD1057,2024-02-27,West,Electronics,Returning,117,299,34983
+ORD1058,2024-02-28,West,Furniture,New,119,159,18921
+ORD1059,2024-02-29,West,Office Supplies,Returning,121,49,5929
